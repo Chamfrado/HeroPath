@@ -1,0 +1,22 @@
+<section class="quest-card">
+  <div>
+    <p class="quest-label">Missão diária</p>
+
+    <h2>{{ title }}</h2>
+
+    <p class="quest-reward">
+      Recompensa: {{ reward }} XP
+    </p>
+
+    <p class="quest-status">
+      Status:
+      <strong>{{ completed ? 'Concluída' : 'Pendente' }}</strong>
+    </p>
+  </div>
+
+  <button
+    [disabled]="completed"
+    (click)="completeQuest()">
+    {{ completed ? 'Missão concluída' : 'Completar missão' }}
+  </button>
+</section>
