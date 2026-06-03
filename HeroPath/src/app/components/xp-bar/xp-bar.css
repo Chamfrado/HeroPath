@@ -1,0 +1,30 @@
+.xp-card {
+  padding: 24px;
+  border-radius: 20px;
+  background: #111827;
+  border: 1px solid #1f2937;
+  margin-bottom: 24px;
+}
+
+.xp-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.xp-info span {
+  color: #cbd5e1;
+}
+
+.xp-bar {
+  height: 16px;
+  border-radius: 999px;
+  background: #334155;
+  overflow: hidden;
+}
+
+.xp-progress {
+  height: 100%;
+  border-radius: 999px;
+  background: #22c55e;
+}
