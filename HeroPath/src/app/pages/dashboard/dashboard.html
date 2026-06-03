@@ -1,0 +1,23 @@
+<main class="dashboard">
+  <section class="welcome-card">
+    <p>Bem-vindo de volta,</p>
+
+    <h1>{{ userName }}</h1>
+
+    <span>
+      Nível {{ userLevel }}
+    </span>
+  </section>
+
+  <app-xp-bar
+    [currentXp]="currentXp"
+    [maxXp]="maxXp">
+  </app-xp-bar>
+
+  <app-quest-card
+    [title]="dailyQuestTitle"
+    [reward]="dailyQuestReward"
+    [completed]="dailyQuestCompleted"
+    (completedQuest)="completeQuest()">
+  </app-quest-card>
+</main>
